@@ -1,0 +1,40 @@
+.storySection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #9B6E4D; /* brown background */
+  /* min-height: 10vh;  */
+}
+
+.textContainer {
+  flex: 1;
+  color: white;
+  font-family: "Georgia", serif;
+  /* padding-right: 40px; */
+  margin-left: 100px;
+  font-family: Cormorant, serif;
+  justify-content: center;
+  align-content: center;
+}
+
+
+.textContainer p {
+  font-size: 25px;
+  line-height: 1;
+  /* word-spacing: 10px; */
+  font-weight: 100;
+
+}
+
+.imageContainer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  height: 70vh;
+  width: 120%;
+}
+
+.imageContainer img {
+  max-width: 500px;
+  object-fit: cover;
+}

@@ -1,0 +1,68 @@
+/* .hero {
+  background-image: url('../images/main_img.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh; 
+  position: relative;
+  color: white;
+  width: 100%;
+}  */
+
+/* .hero{
+  background-image: url('../images/main_img.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 150vh;
+  width: 206vh;
+}
+
+img{
+    height: 150vh;
+  width: 206vh;
+} */
+
+
+/* .navbar {
+  display: block;
+  align-content: center;
+  position: absolute; 
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 400;
+    color: black;
+    font-family: "Inknut Antiqua", serif;
+    margin-top: 30px;
+}
+
+.navLinks {
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  font-family: "Cinzel", serif;
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 30px;
+}
+
+.navLinks li {
+  cursor: pointer;
+}
+
+.heroContent {
+  position: absolute;
+  color: aliceblue;
+  text-align: center;
+  font-family: "Cinzel", serif;
+  top: 100%;
+  left: 25%;
+} */

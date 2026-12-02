@@ -1,0 +1,149 @@
+.image-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+
+}
+
+.image-grid {
+  display: flex;
+ gap: 40px; 
+  flex-wrap: wrap;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+   overflow: hidden;
+    width: 100%; 
+      bottom: 10px;
+}
+
+.fade-in {
+  opacity: 1;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+.image-card {
+  position: relative;
+ width: 250px;  
+  left: 0;      
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.5s ease;
+  /* box-shadow: 2px 3px 10px 0px #4E504B; */
+  /* padding-bottom: 10px; */
+  /* top: 10px; */
+}
+
+.image-container1 {
+  position: relative;
+
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.arrow-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: white;
+  border-radius: 50%;
+  padding: 20px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow {
+  position: absolute;
+  font-size: 40px;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.arrow-default {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.arrow-hover {
+  opacity: 0;
+  transform: translate(-20px, 20px); 
+}
+
+.overlay-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  font-family: "Cormorant", serif;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  padding-left: 15px;
+  padding-top: -30px;
+  box-sizing: border-box;
+  height: 35%;
+ margin-top: -30px;
+  color: #4E504B;
+}
+
+.overlay-content h3{
+     font-size: 25px;
+     top: 0;
+     margin-bottom: 0px;
+}
+
+.overlay-content p{
+    font-family: "Manrope", sans-serif;
+    font-size: 15px;
+    margin-top: 0px;
+}
+
+.cta-button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+.page-button {
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  border: none;
+  background-color: #ddd;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+}
+
+.page-button.active,
+.page-button:hover {
+  background-color: #313B41;
+}
+
+
+.image-card:hover .image {
+  transform: scale(1.05) rotate(1deg);
+}
+
+.image-card:hover .arrow-default {
+  transform: translate(20px, -20px); 
+  opacity: 0;
+}
+
+.image-card:hover .arrow-hover {
+  transform: translate(-0px, 0px); 
+  opacity: 1;
+}
+

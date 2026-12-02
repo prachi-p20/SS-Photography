@@ -1,0 +1,80 @@
+.Footer{
+    background-color: #EEEAE7;
+    display: flex;
+    justify-content: space-between;
+    height: 350px;
+    width: 100%;
+}
+
+.section1{
+    display: block;
+    margin-top: 30px;
+    margin-left: 60px;
+}
+
+.section1 h4{
+    font-family: Cormorant, serif;
+    font-size: 35px;
+    word-spacing: 2px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+.social-links{
+    display: flex;
+    justify-content: space-between;
+    font-family: Manrope, serif;
+}
+.social-links a{
+    top: -30px;
+    text-decoration: none;
+    font-size: 10px;
+    color: black;
+}
+
+.section2{
+    display: flex;
+    justify-content: space-between;
+    /* margin-right: 90px; */
+    margin-top: 65px;
+    font-family: Manrope, serif;
+}
+.set1{
+    display: block;
+    width: 200px;
+    margin-right: 60px;
+}
+
+.set1 p{
+    font-size: 13px;
+}
+
+.set1 p{
+    margin-top: -20px;
+}
+
+.set2{
+    margin-right: 30px;
+}
+
+.set2 h3{
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.set2 p{
+    font-size: 13px;
+}
+
+.mail{
+    margin-top: 60px;
+}
+.mail p{
+margin-bottom: 30px;
+}
+
+.Terms{
+    margin-top: 45px;
+}
+
+
